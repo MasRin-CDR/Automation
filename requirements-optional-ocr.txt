@@ -1,0 +1,5 @@
+# Optional OCR fallback. Install only when OCR fallback is needed.
+# PaddleOCR may require additional native dependencies depending on the machine.
+paddleocr>=2.8.1
+paddlepaddle>=2.6.2
+numpy>=1.26.4
